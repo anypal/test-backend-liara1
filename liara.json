@@ -1,0 +1,11 @@
+{
+    "platform": "node",
+    "app": "test-backend",
+    "port": 3000,
+    "node": {
+        "version": "18"
+    },
+    "run": {
+        "command": "npm start"
+    }
+}
